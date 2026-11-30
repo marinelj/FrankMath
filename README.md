@@ -11,6 +11,14 @@
 
 用浏览器直接打开对应的 HTML 即可，不需要服务器。各目录里还有源码、语音素材、验算脚本和修订说明，方便以后改题或重新打包。
 
+## 坐标实验室
+
+- [线上练习 4 · 平面镜实验](https://marinelj.github.io/FrankMath/coordinate-lab/#mirror)
+- [线上练习 5 · 回声定位](https://marinelj.github.io/FrankMath/coordinate-lab/#echo)
+- [Gemini 评审入口与记录](./GEMINI_REVIEW.md)
+
+两题共用 `coordinate-lab/index.html`，解析密码为 `1130`。
+
 ## 显示讲解
 
 讲解和答案默认是关的。打开「显示讲解」时需要密码：

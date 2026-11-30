@@ -92,3 +92,7 @@
 - **提交**：`b18ad693d1e862488acf7a61fa8fb569968839b0`。
 - **静态检查**：在线读取已提交的 HTML，确认文件完整、只有一个 `const answers`、包含三段解析、ASA/SAS 推导、密码 `5555`、作图工具标签和清空解析 DOM 的逻辑。
 - **待确认项**：应以 GitHub Pages Actions 成功状态确认上线；真正的桌面/手机浏览器逐项交互回归测试并未在此静态检查中执行，不应标记为已通过。后续“三级提示/高亮同步”仍未纳入本次。
+
+## 5. 坐标实验室与 Gemini 评审
+
+练习 4 和 5 共用 `coordinate-lab/index.html`。从 [FrankMath 首页](https://marinelj.github.io/FrankMath/) 可以分别进入两题。Gemini 应先读根目录的 [GEMINI_REVIEW.md](./GEMINI_REVIEW.md)，再打开对应的线上链接实测，并将反馈追加至该文件的评审记录。
