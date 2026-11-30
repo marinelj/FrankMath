@@ -15,7 +15,7 @@
 
 - [线上练习 4 · 平面镜实验](https://marinelj.github.io/FrankMath/coordinate-lab/#mirror)
 - [线上练习 5 · 回声定位](https://marinelj.github.io/FrankMath/coordinate-lab/#echo)
-- [Gemini 评审入口与记录](./GEMINI_REVIEW.md)
+- [Gemini 评审入口与记录](./AGENTS.md#5-坐标实验室与-gemini-评审)
 
 两题共用 `coordinate-lab/index.html`，解析密码为 `1130`。
 
